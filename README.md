@@ -1,7 +1,10 @@
 ![Go](https://github.com/wlanboy/kanbantabs/workflows/Go/badge.svg?branch=main) ![Docker build and publish image](https://github.com/wlanboy/kanbantabs/workflows/Docker%20build%20and%20publish%20image/badge.svg)
 
-# kanbantabs
+# kanbantabs (Go)
+
 Kanban board for the console, written in Go. kanbantabs keeps the board in a local JSON file.
+
+A terminal UI variant written in Python with Textual is available as [kanban](https://github.com/wlanboy/kanban). It reads and writes the same file.
 
 Example:
 ```bash
